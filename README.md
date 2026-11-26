@@ -1,26 +1,16 @@
 # Chris McNosky
 
-**Technical project delivery · software quality · full-stack web delivery · AI evaluation**
+**Business Analysis and Project Delivery | Requirements, Testing and AI Evaluation**
 
-I make difficult, unfamiliar problems solvable—and carry the work through to a
-result that holds up.
+I turn unclear requests into requirements people can test. I define what should happen, document the exceptions, and follow the work through review.
 
-I break down the problem, identify the expertise and
-evidence it needs, define success, direct implementation and separate review,
-and pursue corrections when testing shows the first answer is not ready. I make
-acceptance and release decisions from the underlying record, including the
-failures.
+[Career profile and résumé](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
 
-My work spans open-source software, AI evaluation, and web delivery. I
-lead Cleargrain Docs, where I bring together technical project delivery,
-AI evaluation, research, spreadsheets, and documentation.
+## Start with three examples
 
-[Portfolio](https://cmcnosky.github.io/) · [Career profile](https://cmcnosky.github.io/why-hire/) · [Résumé with contribution evidence](https://cmcnosky.github.io/why-hire/Chris%20McNosky%20Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
-
-For an employer, the mechanism is practical: clearer requirements, earlier
-discovery of mistakes, explicit acceptance criteria, and handoffs that show what
-is complete and what remains open. When that prevents avoidable rework or frees
-specialist time, it can lower delivery cost and create capacity for other work.
+- **AI evaluation:** [Stinger’s correction record](https://cmcnosky.github.io/cleargrain/evidence/stinger-c04/) shows how a valid refusal was mislabeled and how new regression cases checked the correction.
+- **Technical delivery:** [Tokio](https://github.com/tokio-rs/tokio/pull/8374) and [Grafana](https://github.com/grafana/grafana/pull/131070) show work I helped take from requirements and tests through maintainer review and merge.
+- **Business workflows:** [Cleargrain’s handover procedure](https://cleargraindocs.com/work/shared-drive-handover-sop) combines three public sources into a usable process with exception handling, a checklist, and a tracking register.
 
 ## Selected work
 
@@ -99,6 +89,10 @@ implementation and readiness requirements.
 [implementation status](https://github.com/cmcnosky/WASP-2.0/blob/main/docs/IMPLEMENTATION_STATUS.md) ·
 [order-safety tests](https://github.com/cmcnosky/WASP-2.0/blob/main/crates/trader-execution/tests/order_safety.rs)
 
+### Traceglass · Independent requirements project
+
+I set a boundary for an evidence-review tool: decide whether the records provided support a claim, without looking up the claim externally. That decision removed external retrieval and focused the workflow on matching claims to the evidence supplied.
+
 ## More to inspect
 
 - [Side Effects Lab](https://github.com/cmcnosky/side-effects-lab): held a change
@@ -113,9 +107,4 @@ implementation and readiness requirements.
 - [Cleargrain Docs — evidence and analysis](https://cmcnosky.github.io/cleargrain/): technical evidence
   briefs, methods, and correction records.
 
-Open to full-time roles where I can make difficult, unfamiliar work tractable,
-direct technical execution and separate review, and own evidence-based quality
-and release decisions, including
-technical project delivery, software quality, AI evaluation and safety testing,
-and full-stack web delivery. Contract work is also available for bounded delivery, evaluation, and
-reliability reviews. [Get in touch](mailto:cmcnosky@gmail.com).
+I’m interested in full-time business analysis, implementation, business systems, and project delivery work. I also consider bounded evaluation and workflow assignments. [Get in touch](mailto:cmcnosky@gmail.com).
