@@ -4,6 +4,8 @@
 
 I turn unclear requests into requirements people can test. I define what should happen, document the exceptions, and follow the work through review.
 
+I’m the founder of [Cleargrain](https://cleargraindocs.com/), a practice focused on **Websites & Business Tools**.
+
 [Career profile and résumé](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
 
 ## Start with three examples
@@ -104,7 +106,7 @@ I set a boundary for an evidence-review tool: decide whether the records provide
 - [High Pie storefront](https://github.com/cmcnosky/high-pie-hemp-website): a
   responsive HTML/CSS/JavaScript catalog preview with shared product data and a
   repository-local verification script.
-- [Cleargrain Docs — evidence and analysis](https://cmcnosky.github.io/cleargrain/): technical evidence
+- [Cleargrain technical evidence archive](https://cmcnosky.github.io/cleargrain/): technical evidence
   briefs, methods, and correction records.
 
 I’m interested in full-time business analysis, implementation, business systems, and project delivery work. I also consider bounded evaluation and workflow assignments. [Get in touch](mailto:cmcnosky@gmail.com).
