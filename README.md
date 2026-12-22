@@ -11,16 +11,17 @@ I’m the founder of [Cleargrain](https://cleargraindocs.com/), a practice focus
 ## Start with three examples
 
 - **AI evaluation:** [Stinger’s correction record](https://cmcnosky.github.io/cleargrain/evidence/stinger-c04/) shows how a valid refusal was mislabeled and how new regression cases checked the correction.
-- **Technical delivery:** [Tokio](https://github.com/tokio-rs/tokio/pull/8374) and [Grafana](https://github.com/grafana/grafana/pull/131070) show work I helped take from requirements and tests through maintainer review and merge.
+- **Technical delivery:** My [Tokio contribution](https://github.com/tokio-rs/tokio/pull/8374) shipped in [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0). I also helped take a [Grafana fix for short links](https://github.com/grafana/grafana/pull/131070) from requirements and tests through maintainer review and merge.
 - **Business workflows:** [Cleargrain’s handover procedure](https://cleargraindocs.com/work/shared-drive-handover-sop) combines three public sources into a usable process with exception handling, a checklist, and a tracking register.
 
 ## Selected work
 
 ### [Tokio: conditional `select!` branches](https://github.com/tokio-rs/tokio/pull/8374) · Rust
 
-Led delivery of a Rust feature approved and merged into Tokio, the
-open-source asynchronous runtime, on October 21, 2026. The contribution resolved
-an E-hard feature request opened in July 2021.
+I led delivery of this feature for Tokio, the open-source asynchronous runtime for Rust.
+Developers can now use `#[cfg(...)]` on individual `select!` branches to include
+platform-specific code without duplicating the whole block. This resolved an
+`E-hard` feature request opened on July 20, 2021.
 
 I framed the problem and acceptance criteria, directed implementation and testing,
 and investigated earlier fairness and parsing failures. Before publication, a
@@ -38,7 +39,9 @@ cfg probe produced one final select body; the measurements do not establish
 zero compile-time overhead. Upstream CI passed, and maintainer Darksonn approved
 the PR before merge.
 
-**Status:** Merged upstream as `de7a96a` on October 21, 2026.
+**Status:** I submitted [PR #8374](https://github.com/tokio-rs/tokio/pull/8374) on August 20, 2026.
+Maintainers merged it as `de7a96a` on October 21. It shipped in
+[Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) on December 20, 2026.
 
 **Start here:** [implementation and tests](https://github.com/tokio-rs/tokio/pull/8374/files) ·
 [maintainer approval](https://github.com/tokio-rs/tokio/pull/8374#pullrequestreview-5598690059) ·
