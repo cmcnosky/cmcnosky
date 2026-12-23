@@ -18,7 +18,7 @@ I’m the founder of [Cleargrain](https://cleargraindocs.com/), a practice focus
 
 <a name="tokio-conditional-select-branches--rust"></a>
 
-### [<img src="assets/tokio-github.png" alt="Tokio" height="40" align="absmiddle"> Conditional `select!` branches](https://github.com/tokio-rs/tokio/pull/8374) · <img src="assets/rust.svg" alt="Rust" height="24" align="absmiddle"> Rust
+### [<img src="assets/tokio-github.png" alt="Tokio" height="40" align="absmiddle"> Conditional `select!` branches](https://github.com/tokio-rs/tokio/pull/8374) · <img src="assets/rust.svg" alt="Rust" height="30" align="absmiddle"> Rust
 
 I led delivery of this feature for Tokio, the open-source asynchronous runtime for Rust.
 Developers can now use `#[cfg(...)]` on individual `select!` branches to include
@@ -56,7 +56,9 @@ Firelink added [a regression test](https://github.com/nimbold/Firelink/blob/v1.6
 [merge commit](https://github.com/tokio-rs/tokio/commit/de7a96abd86bd85159ce1161823e7589edb8367c) ·
 [original feature request](https://github.com/tokio-rs/tokio/issues/3974)
 
-### [Grafana: merged ShortURL compatibility fix](https://github.com/grafana/grafana/pull/131070) · Go
+<a name="grafana-merged-shorturl-compatibility-fix--go"></a>
+
+### <img src="assets/grafana-github.png" alt="Grafana" height="40" align="absmiddle"> [Merged ShortURL compatibility fix](https://github.com/grafana/grafana/pull/131070) · Go
 
 Delivered a backend compatibility fix that was approved and merged upstream.
 The fix uses the authenticated numeric organization ID for non-Cloud response
@@ -89,7 +91,7 @@ and retailer-click measurement.
 
 **Start here:** [live website](https://readshruti.com)
 
-### [WASP 2.0](https://github.com/cmcnosky/WASP-2.0) · <img src="assets/rust.svg" alt="Rust" height="24" align="absmiddle"> Rust / Python / PostgreSQL
+### [WASP 2.0](https://github.com/cmcnosky/WASP-2.0) · <img src="assets/rust.svg" alt="Rust" height="30" align="absmiddle"> Rust / Python / PostgreSQL
 
 A trading-system project organized around a shared strategy and risk core,
 durable order intents, reconciliation, and explicit authorization gates. Python
