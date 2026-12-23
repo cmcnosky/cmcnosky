@@ -1,6 +1,6 @@
 # Chris McNosky
 
-**Business Analysis and Project Delivery | Requirements, Testing and AI Evaluation**
+**Business Analysis and Project Delivery | Requirements, Testing, and AI Evaluation**
 
 I turn unclear requests into requirements people can test. I define what should happen, document the exceptions, and follow the work through review.
 
@@ -11,7 +11,7 @@ I’m the founder of [Cleargrain](https://cleargraindocs.com/), a practice focus
 ## Start with three examples
 
 - **AI evaluation:** [Stinger’s correction record](https://cmcnosky.github.io/cleargrain/evidence/stinger-c04/) shows how a valid refusal was mislabeled and how new regression cases checked the correction.
-- **Technical delivery:** My [Tokio contribution](https://github.com/tokio-rs/tokio/pull/8374) shipped in [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0). I also helped take a [Grafana fix for short links](https://github.com/grafana/grafana/pull/131070) from requirements and tests through maintainer review and merge.
+- **Technical delivery:** Within 19 hours of [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) going live, Firelink [used my feature in its desktop app](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb). I also helped take a [Grafana fix for short links](https://github.com/grafana/grafana/pull/131070) from requirements and tests through maintainer review and merge.
 - **Business workflows:** [Cleargrain’s handover procedure](https://cleargraindocs.com/work/shared-drive-handover-sop) combines three public sources into a usable process with exception handling, a checklist, and a tracking register.
 
 ## Selected work
@@ -42,6 +42,10 @@ the PR before merge.
 **Status:** I submitted [PR #8374](https://github.com/tokio-rs/tokio/pull/8374) on August 20, 2026.
 Maintainers merged it as `de7a96a` on October 21. It shipped in
 [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) on December 20, 2026.
+
+**Independent adoption.** Within 19 hours of publication, Firelink [replaced separate Linux and non-Linux waiting logic](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) with one `select!` block. It keeps the timer on all platforms and compiles the extra window notification only on Linux.
+
+Firelink added [a regression test](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L806-L835) in the same commit and shipped [version 1.6.3](https://github.com/nimbold/Firelink/releases/tag/v1.6.3) within 47 hours of Tokio’s release. That test passed on [Linux](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940156571) and [macOS](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940153916). [See the timeline and how it compares with Firelink’s prior eight Tokio upgrades](https://cmcnosky.github.io/why-hire/#firelink).
 
 **Start here:** [implementation and tests](https://github.com/tokio-rs/tokio/pull/8374/files) ·
 [maintainer approval](https://github.com/tokio-rs/tokio/pull/8374#pullrequestreview-5598690059) ·
