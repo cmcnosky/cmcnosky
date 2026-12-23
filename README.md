@@ -66,6 +66,8 @@ links, omits `orgId` in Grafana Cloud, and preserves configured application
 subpaths. Table-driven handler regressions cover default, matching, conflicting,
 and Cloud namespace cases. The merge closed the tracked bug.
 
+[Platform One](https://p1.dso.mil/about), part of the U.S. Department of the Air Force, lists [Grafana 13.3.1](https://github.com/grafana/grafana/blob/v13.3.1/pkg/api/short_url.go#L230-L235) in its [Big Bang 4.2.0 release notes](https://docs-bigbang.dso.mil/4.2.0/release-notes/). That version contains the [short-link fix](https://github.com/grafana/grafana/blob/v13.3.1/pkg/registry/apps/shorturl/conversions.go#L58-L62). [Compare both published package lists and the corresponding Grafana code.](https://cmcnosky.github.io/why-hire/#grafana-evidence)
+
 **Start here:** [merged pull request and tests](https://github.com/grafana/grafana/pull/131070) ·
 [original problem](https://github.com/grafana/grafana/issues/130873) ·
 [merge commit](https://github.com/grafana/grafana/commit/6a038175eb0b75a8f25338748af3742c60dbc6d8)
