@@ -16,7 +16,9 @@ I’m the founder of [Cleargrain](https://cleargraindocs.com/), a practice focus
 
 ## Selected work
 
-### [Tokio: conditional `select!` branches](https://github.com/tokio-rs/tokio/pull/8374) · Rust
+<a name="tokio-conditional-select-branches--rust"></a>
+
+### [<img src="assets/tokio-github.png" alt="Tokio" height="40" align="absmiddle"> Conditional `select!` branches](https://github.com/tokio-rs/tokio/pull/8374) · <img src="assets/rust.svg" alt="Rust" height="24" align="absmiddle"> Rust
 
 I led delivery of this feature for Tokio, the open-source asynchronous runtime for Rust.
 Developers can now use `#[cfg(...)]` on individual `select!` branches to include
@@ -87,7 +89,7 @@ and retailer-click measurement.
 
 **Start here:** [live website](https://readshruti.com)
 
-### [WASP 2.0](https://github.com/cmcnosky/WASP-2.0) · Rust / Python / PostgreSQL
+### [WASP 2.0](https://github.com/cmcnosky/WASP-2.0) · <img src="assets/rust.svg" alt="Rust" height="24" align="absmiddle"> Rust / Python / PostgreSQL
 
 A trading-system project organized around a shared strategy and risk core,
 durable order intents, reconciliation, and explicit authorization gates. Python
@@ -117,3 +119,5 @@ I set a boundary for an evidence-review tool: decide whether the records provide
   briefs, methods, and correction records.
 
 I’m interested in full-time business analysis, implementation, business systems, and project delivery work. I also consider bounded evaluation and workflow assignments. [Get in touch](mailto:cmcnosky@gmail.com).
+
+[Project artwork credits](assets/credits.txt)
