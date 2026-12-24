@@ -2,13 +2,13 @@
 
 **Business Analysis and Project Delivery | Requirements, Testing, and AI Evaluation**
 
-Within 19 hours of the [Tokio 1.55.0 release](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0), **Firelink [used my feature](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) to replace two versions of the same code with one.** The desktop download manager added a regression test and [shipped the change within 47 hours](https://github.com/nimbold/Firelink/releases/tag/v1.6.3).
+**Firelink [used my Tokio feature](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) to replace two versions of the same code with one.** The download manager’s developers can now update the shared logic in one place and keep an extra step that only Linux needs. The feature shipped in [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0), and the change went out in [Firelink 1.6.3](https://github.com/nimbold/Firelink/releases/tag/v1.6.3).
 
 I turned a five-year-old request into requirements people could test, guided the work through review, and answered a maintainer’s question with [compiler measurements](https://github.com/tokio-rs/tokio/pull/8374#discussion_r3984177192).
 
 I’m the founder of [Cleargrain](https://cleargraindocs.com/), a practice focused on **Websites & Business Tools**.
 
-[Firelink timeline](https://cmcnosky.github.io/why-hire/#firelink) · [20 project records](https://cmcnosky.github.io/why-hire/#reach) · [Career profile and résumé](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
+[Firelink evidence](https://cmcnosky.github.io/why-hire/#firelink) · [20 project records](https://cmcnosky.github.io/why-hire/#reach) · [Career profile and résumé](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
 
 ## Start with three examples
 
@@ -46,9 +46,9 @@ the PR before merge.
 Maintainers merged it as `de7a96a` on October 21. It shipped in
 [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) on December 20, 2026.
 
-**Independent adoption.** Within 19 hours of publication, Firelink [replaced separate Linux and non-Linux waiting logic](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) with one `select!` block. It keeps the timer on all platforms and compiles the extra window notification only on Linux.
+**Independent adoption.** Firelink [replaced separate Linux and non-Linux waiting logic](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) with one `select!` block. It keeps the timer on all platforms and compiles the extra window notification only on Linux.
 
-Firelink added [a regression test](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L806-L835) in the same commit and shipped [version 1.6.3](https://github.com/nimbold/Firelink/releases/tag/v1.6.3) within 47 hours of Tokio’s release. That test passed on [Linux](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940156571) and [macOS](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940153916). [See the timeline and how it compares with Firelink’s prior eight Tokio upgrades](https://cmcnosky.github.io/why-hire/#firelink).
+Firelink added [a regression test](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L806-L835) in the same commit and shipped [version 1.6.3](https://github.com/nimbold/Firelink/releases/tag/v1.6.3). That test passed on [Linux](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940156571) and [macOS](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940153916). [See the timeline and how it compares with Firelink’s prior eight Tokio upgrades](https://cmcnosky.github.io/why-hire/#firelink).
 
 The dependency files for [Google](https://github.com/google/ippusb/blob/1c70a2cffa5f827b4b98e26433e2ca9f1d88a11e/Cargo.lock#L282-L285), [NVIDIA](https://github.com/NVIDIA-NeMo/Switchyard/blob/718e0ef1efcce6eeec84948c45bd72705d3bf3a0/Cargo.lock#L3956-L3959), [Meta](https://github.com/meta/flow/blob/b9d5e64697d75c5882539973824b483f68c10335/Cargo.lock#L4953-L4956), [Intel](https://github.com/intel/confidential-computing.tee.dcap.k8s.qgs/blob/2842ad2d8856ea6888bf7241a3c40569e3050bab/Cargo.lock#L2549-L2552), [Cloudflare](https://github.com/cloudflare/flagship/blob/cd9f2525ee389d029d0ca3d3a8656971a6ba0a83/sdks/rust/Cargo.lock#L1405-L1408), and [WhatsApp](https://github.com/WhatsApp/erlang-language-platform/blob/9905b6953c4a39dc2e2c2943fe203fba82e540f6/Cargo.lock#L2884-L2887) projects list Tokio 1.55.0. So do [Rust docs.rs](https://github.com/rust-lang/docs.rs/blob/0fad20372dd718555a6753057fa9a5d25aad240c/Cargo.lock#L8270-L8273), [ClickHouse clickhousectl](https://github.com/ClickHouse/clickhousectl/blob/542728d291fb43cbaf17750776e7983c69c5450f/Cargo.lock#L3584-L3587), [New Relic Agent Control](https://github.com/newrelic/newrelic-agent-control/blob/ec59bc5b0712db0f1452e2d60707de430f6a9e4f/Cargo.lock#L5058-L5061), and [vLLM Rust dependencies](https://github.com/vllm-project/vllm/blob/a660e3be75cf5678ab31781bc33a6c146d022678/rust/Cargo.lock#L4794-L4797). Those files establish the version. Firelink’s source shows the feature in use.
 
