@@ -49,6 +49,8 @@ Maintainers merged it as `de7a96a` on October 21. It shipped in
 
 Firelink added [a regression test](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L806-L835) in the same commit and shipped [version 1.6.3](https://github.com/nimbold/Firelink/releases/tag/v1.6.3) within 47 hours of Tokio’s release. That test passed on [Linux](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940156571) and [macOS](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940153916). [See the timeline and how it compares with Firelink’s prior eight Tokio upgrades](https://cmcnosky.github.io/why-hire/#firelink).
 
+The dependency files for [Google’s IPP-USB](https://github.com/google/ippusb/blob/1c70a2cffa5f827b4b98e26433e2ca9f1d88a11e/Cargo.lock#L282-L285), [NVIDIA NeMo’s Switchyard](https://github.com/NVIDIA-NeMo/Switchyard/blob/718e0ef1efcce6eeec84948c45bd72705d3bf3a0/Cargo.lock#L3956-L3959), [Meta’s Flow](https://github.com/meta/flow/blob/b9d5e64697d75c5882539973824b483f68c10335/Cargo.lock#L4953-L4956), and [Cloudflare’s Flagship Rust SDK](https://github.com/cloudflare/flagship/blob/cd9f2525ee389d029d0ca3d3a8656971a6ba0a83/sdks/rust/Cargo.lock#L1405-L1408) list Tokio 1.55.0. Firelink’s code shows direct use of my feature. The dependency files establish only the version.
+
 **Start here:** [implementation and tests](https://github.com/tokio-rs/tokio/pull/8374/files) ·
 [maintainer approval](https://github.com/tokio-rs/tokio/pull/8374#pullrequestreview-5598690059) ·
 [expansion measurements](https://github.com/tokio-rs/tokio/pull/8374#discussion_r3984177192) ·
@@ -67,6 +69,8 @@ subpaths. Table-driven handler regressions cover default, matching, conflicting,
 and Cloud namespace cases. The merge closed the tracked bug.
 
 [Platform One](https://p1.dso.mil/about), part of the U.S. Department of the Air Force, lists [Grafana 13.3.1](https://github.com/grafana/grafana/blob/v13.3.1/pkg/api/short_url.go#L230-L235) in its [Big Bang 4.2.0 release notes](https://docs-bigbang.dso.mil/4.2.0/release-notes/). That version contains the [short-link fix](https://github.com/grafana/grafana/blob/v13.3.1/pkg/registry/apps/shorturl/conversions.go#L58-L62). [Compare both published package lists and the corresponding Grafana code.](https://cmcnosky.github.io/why-hire/#grafana-evidence)
+
+[Microsoft’s Junco development configuration](https://github.com/microsoft/junco/blob/7f83c5dbcf829d19a11454ce65046d92f31d14b6/docker-compose.yml#L49-L67) defaults to [Grafana 13.3.0](https://github.com/grafana/grafana/blob/v13.3.0/pkg/registry/apps/shorturl/conversions.go#L58-L62). The [AWS Global Capacity Orchestrator sample guide](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws/blob/a78f72c84d2f67ded99eec17ce3be8775e17fbc1/docs/UPGRADING.md#L1813-L1818) documents an upgrade to [13.3.2](https://github.com/grafana/grafana/blob/v13.3.2/pkg/registry/apps/shorturl/conversions.go#L58-L62). Both versions contain the fix. [Compare project records and released code](https://cmcnosky.github.io/why-hire/#reach).
 
 **Start here:** [merged pull request and tests](https://github.com/grafana/grafana/pull/131070) ·
 [original problem](https://github.com/grafana/grafana/issues/130873) ·
