@@ -6,11 +6,11 @@ I turn unfamiliar problems into tested results.
 
 I’m interested in full-time business analysis, implementation, business systems, and project delivery work. I also consider bounded evaluation and workflow assignments.
 
-[Career page and résumé](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
+[Résumé (PDF)](https://cmcnosky.github.io/why-hire/Chris-McNosky-General-Resume.pdf) · [Why Hire Me](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
 
 ## A recent result
 
-**Firelink [used my Tokio feature](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) to replace two versions of the same code with one.** The download manager’s developers can now update the shared logic in one place and keep an extra step that only Linux needs. The feature shipped in [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0), and the change went out in [Firelink 1.6.3](https://github.com/nimbold/Firelink/releases/tag/v1.6.3).
+**Firelink [used my Tokio feature](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) to replace two versions of the same code with one.** The download manager’s developers can now update the shared logic in one place and keep an extra step that only Linux needs. The feature shipped in [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0), and four consecutive Firelink releases use it, from [1.6.3](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L398-L407) through [1.6.6](https://github.com/nimbold/Firelink/blob/v1.6.6/src-tauri/src/renderer.rs#L398-L407).
 
 I turned a five-year-old request into requirements people could test, guided the work through review, and answered a maintainer’s question with [compiler measurements](https://github.com/tokio-rs/tokio/pull/8374#discussion_r3984177192).
 
@@ -35,7 +35,7 @@ feature request opened on July 20, 2021.
 
 **Status:** I submitted [PR #8374](https://github.com/tokio-rs/tokio/pull/8374) on August 20, 2026.
 Maintainers merged it as `de7a96a` on October 21. It shipped in
-[Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) on December 20, 2026.
+[Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) on December 20, 2026. [Tokio 1.55.1](https://github.com/tokio-rs/tokio/blob/tokio-1.55.1/tokio/src/macros/select.rs#L33-L40) retains the feature.
 
 **Independent adoption.** Firelink [replaced separate Linux and non-Linux waiting logic](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) with one `select!` block. It keeps the timer on all platforms and compiles the extra window notification only on Linux.
 
@@ -85,7 +85,7 @@ The dependency files for [Google](https://github.com/google/ippusb/blob/1c70a2cf
 
 Shared links could open the wrong organization or fail to load. I defined when
 to include the organization ID and checked five cases across self-hosted Grafana
-and Grafana Cloud. Maintainers merged the fix.
+and Grafana Cloud. [Grafana 13.4.1](https://github.com/grafana/grafana/blob/v13.4.1/pkg/api/short_url.go#L230-L235) includes the fix and [all five test cases](https://github.com/grafana/grafana/blob/v13.4.1/pkg/api/short_url_k8s_test.go#L20-L113).
 
 [Platform One](https://p1.dso.mil/about), part of the U.S. Department of the Air Force, lists [Grafana 13.3.1](https://github.com/grafana/grafana/blob/v13.3.1/pkg/api/short_url.go#L230-L235) in its [Big Bang 4.2.0 release notes](https://docs-bigbang.dso.mil/4.2.0/release-notes/). That version contains the [short-link fix](https://github.com/grafana/grafana/blob/v13.3.1/pkg/registry/apps/shorturl/conversions.go#L58-L62). [Compare both published package lists and the corresponding Grafana code.](https://cmcnosky.github.io/why-hire/#grafana-evidence)
 
