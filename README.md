@@ -4,6 +4,8 @@
 
 I turn unfamiliar problems into requirements people can test. I follow the work through review and check what changes for the people using it.
 
+**Tools** · SAP S/4HANA (4 years), Excel, Power Query, Power Pivot, Git, and GitHub
+
 Based in Dallas–Fort Worth and open to relocation. I’m interested in implementation, business systems, software quality, and AI evaluation work.
 
 [Résumé (PDF)](https://cmcnosky.github.io/why-hire/Chris-McNosky-General-Resume.pdf) · [Why Hire Me](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
