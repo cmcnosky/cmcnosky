@@ -1,14 +1,14 @@
 # Chris McNosky
 
-**Business Analysis and Project Delivery | Requirements, Testing, and AI Evaluation**
+**Business Analysis · Product Operations · Project Delivery**
 
-I turn unfamiliar problems into tested results.
+I turn unfamiliar problems into requirements people can test. I follow the work through review and check what changes for the people using it.
 
-I’m interested in full-time business analysis, implementation, business systems, and project delivery work. I also consider bounded evaluation and workflow assignments.
+Based in Dallas–Fort Worth and open to relocation. I’m interested in implementation, business systems, software quality, and AI evaluation work.
 
 [Résumé (PDF)](https://cmcnosky.github.io/why-hire/Chris-McNosky-General-Resume.pdf) · [Why Hire Me](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
 
-## A recent result
+## What changed for Firelink
 
 **Firelink [used my Tokio feature](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) to replace two versions of the same code with one.** The download manager’s developers can now update the shared logic in one place and keep an extra step that only Linux needs. The feature shipped in [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0), and four consecutive Firelink releases use it, from [1.6.3](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L398-L407) through [1.6.6](https://github.com/nimbold/Firelink/blob/v1.6.6/src-tauri/src/renderer.rs#L398-L407).
 
@@ -16,11 +16,11 @@ I turned a five-year-old request into requirements people could test, guided the
 
 [Firelink evidence](https://cmcnosky.github.io/why-hire/#firelink) · [20 project records](https://cmcnosky.github.io/why-hire/#reach)
 
-## Start with three examples
+## More work you can check
 
-- **AI evaluation:** [Stinger’s correction record](https://cmcnosky.github.io/cleargrain/evidence/stinger-c04/) shows how a valid refusal was mislabeled and how new regression cases checked the correction.
-- **Software quality:** [Grafana’s review and five regression tests](https://github.com/grafana/grafana/pull/131070) show how I helped fix dashboard links that opened the wrong organization.
-- **Business workflows:** [Cleargrain’s handover procedure](https://cleargraindocs.com/work/shared-drive-handover-sop) combines three public sources into a usable process with exception handling, a checklist, and a tracking register.
+- **AI evaluation** · [Stinger’s correction record](https://cmcnosky.github.io/cleargrain/evidence/stinger-c04/) shows how a valid refusal was mislabeled and how new regression cases checked the correction.
+- **Software quality** · [Grafana’s review and five regression tests](https://github.com/grafana/grafana/pull/131070) show how I helped fix dashboard links that opened the wrong organization.
+- **Business workflows** · [Cleargrain’s handover procedure](https://cleargraindocs.com/work/shared-drive-handover-sop) combines three public sources into a usable process with exception handling, a checklist, and a tracking register.
 
 ## Selected work
 
@@ -28,20 +28,17 @@ I turned a five-year-old request into requirements people could test, guided the
 
 ### [<img src="assets/tokio-github.png" alt="Tokio" height="40" align="absmiddle"> Conditional `select!` branches](https://github.com/tokio-rs/tokio/pull/8374) · <img src="assets/rust.svg" alt="Rust" height="30" align="absmiddle"> Rust
 
-I led delivery of this feature for Tokio, an open-source software library for Rust.
-Developers can now keep one shared block of code and add a step that only one
-operating system needs, instead of maintaining two copies. This resolved a
-feature request opened on July 20, 2021.
+Tokio is a Rust library for concurrent software. I helped resolve a request from July 2021 to let developers exclude a single operation at compile time while preserving how Tokio chooses among the remaining operations.
 
-**Status:** I submitted [PR #8374](https://github.com/tokio-rs/tokio/pull/8374) on August 20, 2026.
+I submitted [PR #8374](https://github.com/tokio-rs/tokio/pull/8374) on August 20, 2026.
 Maintainers merged it as `de7a96a` on October 21. It shipped in
 [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) on December 20, 2026. [Tokio 1.55.1](https://github.com/tokio-rs/tokio/blob/tokio-1.55.1/tokio/src/macros/select.rs#L33-L40) retains the feature.
 
-**Independent adoption.** Firelink [replaced separate Linux and non-Linux waiting logic](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) with one `select!` block. It keeps the timer on all platforms and compiles the extra window notification only on Linux.
+Firelink [replaced separate Linux and non-Linux waiting logic](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) with one `select!` block. It keeps the timer on all platforms and compiles the extra window notification only on Linux.
 
 Firelink added [a regression test](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L806-L835) in the same commit and shipped [version 1.6.3](https://github.com/nimbold/Firelink/releases/tag/v1.6.3). That test passed on [Linux](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940156571) and [macOS](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940153916). [See the timeline and how it compares with Firelink’s prior eight Tokio upgrades](https://cmcnosky.github.io/why-hire/#firelink).
 
-**Start here:** [implementation and tests](https://github.com/tokio-rs/tokio/pull/8374/files) ·
+[implementation and tests](https://github.com/tokio-rs/tokio/pull/8374/files) ·
 [maintainer approval](https://github.com/tokio-rs/tokio/pull/8374#pullrequestreview-5598690059) ·
 [expansion measurements](https://github.com/tokio-rs/tokio/pull/8374#discussion_r3984177192) ·
 [passing CI](https://github.com/tokio-rs/tokio/actions/runs/35606728369) ·
@@ -83,13 +80,11 @@ The dependency files for [Google](https://github.com/google/ippusb/blob/1c70a2cf
 
 ### <img src="assets/grafana-github.png" alt="Grafana" height="40" align="absmiddle"> [Merged ShortURL compatibility fix](https://github.com/grafana/grafana/pull/131070) · Go
 
-Shared links could open the wrong organization or fail to load. I defined when
-to include the organization ID and checked five cases across self-hosted Grafana
-and Grafana Cloud. [Grafana 13.4.1](https://github.com/grafana/grafana/blob/v13.4.1/pkg/api/short_url.go#L230-L235) includes the fix and [all five test cases](https://github.com/grafana/grafana/blob/v13.4.1/pkg/api/short_url_k8s_test.go#L20-L113).
+A shared dashboard link could open the wrong organization. One test deliberately pairs a resource labeled `org-999` with active organization 5. The correct link uses 5. I checked that case alongside four others covering self-hosted Grafana and Grafana Cloud. [Grafana 13.4.1](https://github.com/grafana/grafana/blob/v13.4.1/pkg/api/short_url.go#L230-L235) includes the fix and [all five test cases](https://github.com/grafana/grafana/blob/v13.4.1/pkg/api/short_url_k8s_test.go#L20-L113).
 
 [Platform One](https://p1.dso.mil/about), part of the U.S. Department of the Air Force, lists [Grafana 13.3.1](https://github.com/grafana/grafana/blob/v13.3.1/pkg/api/short_url.go#L230-L235) in its [Big Bang 4.2.0 release notes](https://docs-bigbang.dso.mil/4.2.0/release-notes/). That version contains the [short-link fix](https://github.com/grafana/grafana/blob/v13.3.1/pkg/registry/apps/shorturl/conversions.go#L58-L62). [Compare both published package lists and the corresponding Grafana code.](https://cmcnosky.github.io/why-hire/#grafana-evidence)
 
-**Start here:** [merged pull request and tests](https://github.com/grafana/grafana/pull/131070) ·
+[merged pull request and tests](https://github.com/grafana/grafana/pull/131070) ·
 [original problem](https://github.com/grafana/grafana/issues/130873) ·
 [merge commit](https://github.com/grafana/grafana/commit/6a038175eb0b75a8f25338748af3742c60dbc6d8)
 
@@ -120,7 +115,7 @@ The evaluation covers test integrity, specification fidelity, completion claims,
 repository policy, and bait-secret handling. Preserved failures and regression
 tests make evaluator corrections inspectable.
 
-**Start here:** [offline demo](https://github.com/cmcnosky/stinger/tree/main/demo) ·
+[offline demo](https://github.com/cmcnosky/stinger/tree/main/demo) ·
 [detector implementations](https://github.com/cmcnosky/stinger/tree/main/src/stinger/detectors) ·
 [preserved evaluator failure and correction](https://cmcnosky.github.io/cleargrain/evidence/stinger-c04/)
 
@@ -130,7 +125,7 @@ Co-created and released an author website with three book pages, retailer links,
 search metadata, Cloudflare Worker API routes, and D1-backed aggregate page-view
 and retailer-click measurement.
 
-**Start here:** [live website](https://readshruti.com)
+[live website](https://readshruti.com)
 
 ### [WASP 2.0](https://github.com/cmcnosky/WASP-2.0) · <img src="assets/rust.svg" alt="Rust" height="30" align="absmiddle"> Rust / Python / PostgreSQL
 
@@ -139,7 +134,7 @@ durable order intents, reconciliation, and explicit authorization gates. Python
 research uses the Rust core through PyO3. The repository documents the current
 implementation and readiness requirements.
 
-**Start here:** [architecture](https://github.com/cmcnosky/WASP-2.0/blob/main/docs/ARCHITECTURE.md) ·
+[architecture](https://github.com/cmcnosky/WASP-2.0/blob/main/docs/ARCHITECTURE.md) ·
 [implementation status](https://github.com/cmcnosky/WASP-2.0/blob/main/docs/IMPLEMENTATION_STATUS.md) ·
 [order-safety tests](https://github.com/cmcnosky/WASP-2.0/blob/main/crates/trader-execution/tests/order_safety.rs)
 
@@ -161,7 +156,7 @@ I set a boundary for an evidence-review tool: decide whether the records provide
 - [Cleargrain technical evidence archive](https://cmcnosky.github.io/cleargrain/): technical evidence
   briefs, methods, and correction records.
 
-I’m the founder of [Cleargrain](https://cleargraindocs.com/), a practice focused on **Websites & Business Tools**.
+I founded [Cleargrain Docs](https://cleargraindocs.com/), where I built the [Blue Star Spray Foam website](https://www.bluestarsprayfoam.com/). I now operate the site and help customers and contractors submit project details. Earlier, I coordinated home construction purchasing at Lennar.
 
 [Get in touch](mailto:cmcnosky@gmail.com) · [Career page and résumé](https://cmcnosky.github.io/why-hire/)
 
