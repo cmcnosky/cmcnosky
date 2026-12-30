@@ -160,7 +160,7 @@ I scoped an evidence-review tool to check a claim against the records supplied. 
 - [Cleargrain technical evidence archive](https://cmcnosky.github.io/cleargrain/): technical evidence
   briefs, methods, and correction records.
 
-I founded [Cleargrain Docs](https://cleargraindocs.com/), where I built the [Blue Star Spray Foam website](https://www.bluestarsprayfoam.com/). I now operate the site and help customers and contractors submit project details. Earlier, I coordinated home construction purchasing at Lennar.
+I founded [Cleargrain Docs](https://cleargraindocs.com/), where I built the [Blue Star Spray Foam website](https://www.bluestarsprayfoam.com/). In my **Operations & Communications** role at Blue Star, I run the site, screen commercial bid notices, and help homeowners and contractors submit project details. Earlier, I coordinated home construction purchasing at Lennar.
 
 [Get in touch](mailto:cmcnosky@gmail.com) · [Career page and résumé](https://cmcnosky.github.io/why-hire/)
 
