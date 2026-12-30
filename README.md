@@ -32,13 +32,13 @@ I turned a five-year-old request into requirements people could test, guided the
 
 Tokio is a Rust library for concurrent software. I helped resolve a request from July 2021 to let developers exclude a single operation at compile time while preserving how Tokio chooses among the remaining operations.
 
-I submitted [PR #8374](https://github.com/tokio-rs/tokio/pull/8374) on August 20, 2026.
-Maintainers merged it as `de7a96a` on October 21. It shipped in
+I submitted [PR #8374](https://github.com/tokio-rs/tokio/pull/8374) in August 2026. The [first submission](https://github.com/tokio-rs/tokio/commit/47d147d75a588a7f840a13d4ec9c1f80d66562db) and [merge](https://github.com/tokio-rs/tokio/commit/de7a96abd86bd85159ce1161823e7589edb8367c) have the same additions and deletions in all six files, including the tests.
+Tokio approved the change on October 21 and shipped it in
 [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) on December 20, 2026. [Tokio 1.55.1](https://github.com/tokio-rs/tokio/blob/tokio-1.55.1/tokio/src/macros/select.rs#L33-L40) retains the feature.
 
 Firelink [replaced separate Linux and non-Linux waiting logic](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) with one `select!` block. It keeps the timer on all platforms and compiles the extra window notification only on Linux.
 
-Firelink added [a regression test](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L806-L835) in the same commit and shipped [version 1.6.3](https://github.com/nimbold/Firelink/releases/tag/v1.6.3). That test passed on [Linux](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940156571) and [macOS](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940153916). [See the timeline and how it compares with Firelink’s prior eight Tokio upgrades](https://cmcnosky.github.io/why-hire/#firelink).
+Firelink added [a regression test](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L806-L835) in the same commit and shipped [version 1.6.3](https://github.com/nimbold/Firelink/releases/tag/v1.6.3). That test passed on [Linux](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940156571) and [macOS](https://github.com/nimbold/Firelink/actions/runs/51113020696/job/157940153916). [See the timeline and how it compares with Firelink’s prior eight Tokio upgrades](https://cmcnosky.github.io/why-hire/#firelink). The [same code](https://github.com/nimbold/Firelink/blob/v1.6.6/src-tauri/src/renderer.rs#L398-L407) and [regression test](https://github.com/nimbold/Firelink/blob/v1.6.6/src-tauri/src/renderer.rs#L806-L835) appear in four consecutive Firelink releases, 1.6.3 through 1.6.6.
 
 [implementation and tests](https://github.com/tokio-rs/tokio/pull/8374/files) ·
 [maintainer approval](https://github.com/tokio-rs/tokio/pull/8374#pullrequestreview-5598690059) ·
@@ -72,7 +72,9 @@ the PR before merge.
 </details>
 
 <details>
-<summary>Other projects that list Tokio 1.55.0</summary>
+<summary>Tokio package downloads and dependency records</summary>
+
+By December 30, 2026, crates.io had recorded over 10 million downloads of [Tokio 1.55.0 and 1.55.1 combined](https://cmcnosky.github.io/why-hire/#tokio-releases). Repeat downloads and automated builds count toward that total. Firelink’s source shows direct use of the feature.
 
 The dependency files for [Google](https://github.com/google/ippusb/blob/1c70a2cffa5f827b4b98e26433e2ca9f1d88a11e/Cargo.lock#L282-L285), [NVIDIA](https://github.com/NVIDIA-NeMo/Switchyard/blob/718e0ef1efcce6eeec84948c45bd72705d3bf3a0/Cargo.lock#L3956-L3959), [Meta](https://github.com/meta/flow/blob/b9d5e64697d75c5882539973824b483f68c10335/Cargo.lock#L4953-L4956), [Intel](https://github.com/intel/confidential-computing.tee.dcap.k8s.qgs/blob/2842ad2d8856ea6888bf7241a3c40569e3050bab/Cargo.lock#L2549-L2552), [Cloudflare](https://github.com/cloudflare/flagship/blob/cd9f2525ee389d029d0ca3d3a8656971a6ba0a83/sdks/rust/Cargo.lock#L1405-L1408), and [WhatsApp](https://github.com/WhatsApp/erlang-language-platform/blob/9905b6953c4a39dc2e2c2943fe203fba82e540f6/Cargo.lock#L2884-L2887) projects list Tokio 1.55.0. So do [Rust docs.rs](https://github.com/rust-lang/docs.rs/blob/0fad20372dd718555a6753057fa9a5d25aad240c/Cargo.lock#L8270-L8273), [ClickHouse clickhousectl](https://github.com/ClickHouse/clickhousectl/blob/542728d291fb43cbaf17750776e7983c69c5450f/Cargo.lock#L3584-L3587), [New Relic Agent Control](https://github.com/newrelic/newrelic-agent-control/blob/ec59bc5b0712db0f1452e2d60707de430f6a9e4f/Cargo.lock#L5058-L5061), and [vLLM Rust dependencies](https://github.com/vllm-project/vllm/blob/a660e3be75cf5678ab31781bc33a6c146d022678/rust/Cargo.lock#L4794-L4797). Those files establish the version. Firelink’s source shows the feature in use.
 
@@ -84,7 +86,9 @@ The dependency files for [Google](https://github.com/google/ippusb/blob/1c70a2cf
 
 A shared dashboard link could open the wrong organization. One test deliberately pairs a resource labeled `org-999` with active organization 5. The correct link uses 5. I checked that case alongside four others covering self-hosted Grafana and Grafana Cloud. [Grafana 13.4.1](https://github.com/grafana/grafana/blob/v13.4.1/pkg/api/short_url.go#L230-L235) includes the fix and [all five test cases](https://github.com/grafana/grafana/blob/v13.4.1/pkg/api/short_url_k8s_test.go#L20-L113).
 
-The U.S. Air Force’s [Platform One](https://www.dvidshub.net/news/409382/dod-software-giants-sign-joint-collaboration-statement) lists [Grafana 13.3.1](https://github.com/grafana/grafana/blob/v13.3.1/pkg/api/short_url.go#L230-L235) in its [Big Bang 4.2.0 release notes](https://repo1.dso.mil/big-bang/bigbang/-/releases/4.2.0). That version contains the [short-link fix](https://github.com/grafana/grafana/blob/v13.3.1/pkg/registry/apps/shorturl/conversions.go#L58-L62). Under **Packages** in the release notes, expand the version table and find **Grafana**. [Compare the two Big Bang releases and check the Grafana code.](https://cmcnosky.github.io/why-hire/#grafana-evidence)
+Grafana merged the [original repair and five tests](https://github.com/grafana/grafana/commit/c27706bfb371a10be06532c57161c425ffae1fd9) on September 25. The [merged change](https://github.com/grafana/grafana/commit/6a038175eb0b75a8f25338748af3742c60dbc6d8) retains the same edits across all three files. I verified the fix and tests in [seven Grafana releases](https://cmcnosky.github.io/why-hire/#grafana-releases), from 13.3.0 through 13.4.1.
+
+The U.S. Air Force’s [Platform One](https://www.dvidshub.net/news/409382/dod-software-giants-sign-joint-collaboration-statement) lists Grafana versions containing the fix in six consecutive Big Bang releases, from [4.0.0](https://repo1.dso.mil/big-bang/bigbang/-/releases/4.0.0) through [4.4.0](https://repo1.dso.mil/big-bang/bigbang/-/releases/4.4.0). The package tables document versions. They do not identify operational deployments or individual users of the fix.
 
 [merged pull request and tests](https://github.com/grafana/grafana/pull/131070) ·
 [original problem](https://github.com/grafana/grafana/issues/130873) ·
