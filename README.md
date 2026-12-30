@@ -12,7 +12,7 @@ Based in Dallas–Fort Worth and open to relocation. I’m interested in impleme
 
 ## What changed for Firelink
 
-**Firelink [used my Tokio feature](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) to replace two versions of the same code with one.** The download manager’s developers can now update the shared logic in one place and keep an extra step that only Linux needs. The feature shipped in [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0), and four consecutive Firelink releases use it, from [1.6.3](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L398-L407) through [1.6.6](https://github.com/nimbold/Firelink/blob/v1.6.6/src-tauri/src/renderer.rs#L398-L407).
+**Firelink [used my Tokio feature](https://github.com/nimbold/Firelink/commit/fb2d069df6c9a8e545c6fabfc25e43f3344d4ffb) to combine separate Linux and non-Linux code paths.** One block now handles the timer across Linux, macOS, and Windows. Only Linux also listens for a window notification. The feature shipped in [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0), and four consecutive Firelink releases use it, from [1.6.3](https://github.com/nimbold/Firelink/blob/v1.6.3/src-tauri/src/renderer.rs#L398-L407) through [1.6.6](https://github.com/nimbold/Firelink/blob/v1.6.6/src-tauri/src/renderer.rs#L398-L407).
 
 I turned a five-year-old request into requirements people could test, guided the work through review, and answered a maintainer’s question with [compiler measurements](https://github.com/tokio-rs/tokio/pull/8374#discussion_r3984177192).
 
@@ -33,6 +33,7 @@ I turned a five-year-old request into requirements people could test, guided the
 Tokio is a Rust library for concurrent software. I helped resolve a request from July 2021 to let developers exclude a single operation at compile time while preserving how Tokio chooses among the remaining operations.
 
 I submitted [PR #8374](https://github.com/tokio-rs/tokio/pull/8374) in August 2026. The [first submission](https://github.com/tokio-rs/tokio/commit/47d147d75a588a7f840a13d4ec9c1f80d66562db) and [merge](https://github.com/tokio-rs/tokio/commit/de7a96abd86bd85159ce1161823e7589edb8367c) have the same additions and deletions in all six files, including the tests.
+
 Tokio approved the change on October 21 and shipped it in
 [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) on December 20, 2026. [Tokio 1.55.1](https://github.com/tokio-rs/tokio/blob/tokio-1.55.1/tokio/src/macros/select.rs#L33-L40) retains the feature.
 
@@ -55,16 +56,14 @@ platform-specific code without duplicating the whole block. This resolved an
 `E-hard` feature request opened on July 20, 2021.
 
 I framed the problem and acceptance criteria, directed implementation and testing,
-and investigated earlier fairness and parsing failures. Before publication, a
-separate review caused me to reopen a favorable readiness decision and require
-correction.
+and investigated earlier fairness and parsing failures. A separate review found a failing test configuration and gaps in coverage. I held the submission until both were corrected.
 
 The change filters cfg-disabled branches before storage, branch numbering, and polling generation,
 preserving randomized selection and existing syntax. Integration and downstream
 compile tests cover macro hygiene, caller features, preconditions, `biased;`,
 `else`, all-disabled behavior, and the 64-branch boundary.
 
-I answered a reviewer concern about exponential macro expansion with measured
+I answered a reviewer’s question about exponential macro expansion with measured
 10- and 64-branch probes on Rust 1.88 and 1.98 and an exponential control. Each
 cfg probe produced one final select body. These measurements cover macro expansion. Upstream CI passed, and maintainer Darksonn approved
 the PR before merge.
@@ -97,8 +96,7 @@ The U.S. Air Force’s [Platform One](https://www.dvidshub.net/news/409382/dod-s
 <details>
 <summary>What changed in the code and what the tests cover</summary>
 
-Delivered a backend compatibility fix that was approved and merged upstream.
-The fix uses the authenticated numeric organization ID for non-Cloud response
+The compatibility API uses the authenticated numeric organization ID for non-Cloud response
 links, omits `orgId` in Grafana Cloud, and preserves configured application
 subpaths. Table-driven handler regressions cover default, matching, conflicting,
 and Cloud namespace cases. The merge closed the tracked bug.
@@ -146,7 +144,7 @@ implementation and readiness requirements.
 
 ### Traceglass · Independent requirements project
 
-I set a boundary for an evidence-review tool: decide whether the records provided support a claim, without looking up the claim externally. That decision removed external retrieval and focused the workflow on matching claims to the evidence supplied.
+I scoped an evidence-review tool to check a claim against the records supplied. That kept external search results from influencing the assessment.
 
 ## More to inspect
 
