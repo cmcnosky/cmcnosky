@@ -2,7 +2,7 @@
 
 **Product operations · Business analysis · Project delivery**
 
-I turn unfamiliar problems into tested results. I define what needs to change, look for cases that could break the solution, and follow the work through review and release.
+I take responsibility for unfamiliar problems. I turn a request into testable requirements, seek the right expertise, and follow the change through review and release. [Five projects](https://cmcnosky.github.io/why-hire/#tokio-use) use my Tokio feature. I also verified my Grafana repair and all five tests in [seven releases](https://cmcnosky.github.io/why-hire/#grafana-releases).
 
 [One-page résumé (PDF)](https://cmcnosky.github.io/why-hire/Chris-McNosky-General-Resume.pdf) · [Why Hire Me](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
 
@@ -12,7 +12,9 @@ I turn unfamiliar problems into tested results. I define what needs to change, l
 
 Developers asked for a way to skip one event on Windows without maintaining two copies of the same code. I took that [five-year-old request](https://github.com/tokio-rs/tokio/issues/3974) through testing and review. My change lets a program leave out one operation at build time while preserving how Tokio chooses among the others.
 
-**Five projects use the feature.** [Firelink](https://github.com/nimbold/Firelink/blob/v1.6.6/src-tauri/src/renderer.rs#L398-L407) combined two routines into one for Linux, macOS, and Windows. It shipped the change in four releases, from 1.6.3 through 1.6.6. Another maintainer [removed duplicate Windows code in four projects](https://cmcnosky.github.io/why-hire/#tokio-use).
+After an initial recommendation to submit, I requested a second review. It uncovered a failing test configuration and missing coverage. I held the change until both were addressed. When a maintainer raised a separate concern about generated code, I [tested it on two Rust compilers](https://github.com/tokio-rs/tokio/pull/8374#discussion_r3984177192).
+
+**What other developers changed.** [Firelink](https://github.com/nimbold/Firelink/blob/v1.6.6/src-tauri/src/renderer.rs#L398-L407) combined two routines into one for Linux, macOS, and Windows. It shipped the change in four releases, from 1.6.3 through 1.6.6. Another maintainer [removed duplicate Windows code in four projects](https://cmcnosky.github.io/why-hire/#tokio-use).
 
 [Tokio #8374](https://github.com/tokio-rs/tokio/pull/8374) · [Compiler measurements](https://github.com/tokio-rs/tokio/pull/8374#discussion_r3984177192) · [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) · [Firelink release timeline](https://cmcnosky.github.io/why-hire/#firelink)
 
@@ -37,7 +39,7 @@ Separately, [cargo-cop](https://github.com/shaogme/cargo-cop/commit/fdb3f8d99e4c
 
 ## <img src="assets/grafana-github.png" alt="Grafana" height="38" align="absmiddle"> Shared links that open in the right organization
 
-A monitoring alert can include a short link to a chart. Grafana could put the wrong organization in that link. In one of my tests, the stored label says `org-999`, but the active organization is 5. The correct link uses 5.
+A monitoring alert can include a short link to a chart. Grafana could put the wrong organization in that link. In one of my tests, the stored label says `org-999`, but the active organization is 5. Removing the prefix would yield 999. I required the test to check for 5, the active organization’s ID.
 
 **[Seven Grafana releases](https://cmcnosky.github.io/why-hire/#grafana-releases) include my fix and [all five test cases](https://github.com/grafana/grafana/blob/v13.4.1/pkg/api/short_url_k8s_test.go#L20-L113).** They cover self-hosted installations and Grafana Cloud.
 
