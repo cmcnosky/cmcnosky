@@ -2,7 +2,7 @@
 
 **Product operations · Business analysis · Project delivery**
 
-I take responsibility for unfamiliar problems. I agree on what must keep working, find the expertise to test it, and follow the result through review and release. I traced my Tokio feature to [nine releases across five projects](https://cmcnosky.github.io/why-hire/#tokio-use). I verified my Grafana fix and its five regression cases in the source for [seven releases](https://cmcnosky.github.io/why-hire/#grafana-releases).
+I take responsibility for unfamiliar problems. I define what needs to change, what must keep working, and how to test both. I traced my Tokio feature to [nine releases across five projects](https://cmcnosky.github.io/why-hire/#tokio-use). I verified my Grafana fix and its five regression cases in the source for [seven releases](https://cmcnosky.github.io/why-hire/#grafana-releases).
 
 [One-page résumé (PDF)](https://cmcnosky.github.io/why-hire/Chris-McNosky-General-Resume.pdf) · [Why Hire Me](https://cmcnosky.github.io/why-hire/) · [Work samples](https://cmcnosky.github.io/) · [LinkedIn](https://www.linkedin.com/in/chris-mcnosky/) · [Email](mailto:cmcnosky@gmail.com)
 
@@ -14,7 +14,7 @@ Developers asked for a way to skip one event on Windows without maintaining two 
 
 Before submitting, I brought in a second assessment. It identified a test failure in one configuration and missing coverage. I waited for both corrections before submitting. When a maintainer raised a separate concern about generated code, I [provided measurements from two Rust versions](https://github.com/tokio-rs/tokio/pull/8374#discussion_r3984177192).
 
-**What other developers changed.** [Firelink](https://github.com/nimbold/Firelink/blob/v1.6.7/src-tauri/src/renderer.rs#L398-L407) combined two routines into one for Linux, macOS, and Windows. It shipped the change in five releases, from 1.6.3 through 1.6.7. Another maintainer [removed duplicate Windows code in four projects](https://cmcnosky.github.io/why-hire/#tokio-use).
+**What other developers changed.** [Firelink](https://github.com/nimbold/Firelink/blob/v1.6.7/src-tauri/src/renderer.rs#L398-L407) combined two waiting paths in one block for Linux, macOS, and Windows. It shipped the change in five releases, from 1.6.3 through 1.6.7. One other maintainer [removed duplicate Windows code in four projects](https://cmcnosky.github.io/why-hire/#tokio-use).
 
 [Tokio #8374](https://github.com/tokio-rs/tokio/pull/8374) · [Compiler measurements](https://github.com/tokio-rs/tokio/pull/8374#discussion_r3984177192) · [Tokio 1.55.0](https://github.com/tokio-rs/tokio/releases/tag/tokio-1.55.0) · [Firelink release timeline](https://cmcnosky.github.io/why-hire/#firelink)
 
